@@ -1,16 +1,86 @@
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-
+/* BODY */
 body{
-    font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  padding: 40px;
 }
 
+/* ÁREA DOS CARDS */
+.servicos{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
 
-.header{
-    background-color: #222;
-    padding: 20px;
+/* CARD */
+.card{
+  background-color: white;
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+  position: relative;
+}
+
+/* TÍTULO */
+.card h2{
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* LISTA */
+.card ul{
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.card ul li{
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+  color: #555;
+}
+
+/* BOTÃO */
+.card button{
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #0077ff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.card button:hover{
+  background-color: #005fd1;
+}
+
+/* CARD DESTACADO */
+.destaque{
+  border: 2px solid #ffb703;
+}
+
+/* SELO */
+.selo{
+  position: absolute;
+  top: -12px;
+  right: 20px;
+
+  background-color: #ffb703;
+  color: #000;
+
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
 }
