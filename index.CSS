@@ -4,22 +4,22 @@
   box-sizing: border-box;
 }
 
-/* BODY */
+
 body{
   font-family: Arial, Helvetica, sans-serif;
   background-color: #f4f4f4;
   padding: 40px;
 }
 
-/* ÁREA DOS CARDS */
+
 .servicos{
   display: flex;
   justify-content: center;
   gap: 30px;
   flex-wrap: wrap;
-}
+} 
 
-/* CARD */
+
 .card{
   background-color: white;
   width: 280px;
